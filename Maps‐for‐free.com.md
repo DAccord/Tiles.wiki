@@ -1,4 +1,6 @@
-Größe auf Datenträger für Kacheln von [maps-for-free.com](http://maps-for-free.com/)/Tile Disk Usage for Tiles from [maps-for-free.com](http://maps-for-free.com/):
+Größe auf Datenträger für Kacheln von [maps-for-free.com](http://maps-for-free.com/)/Tile Disk Usage for Tiles from [maps-for-free.com](http://maps-for-free.com/):  
+Erste Zeile: Zoom-Stufe. First Row: Zoom value.  
+Erste Spalte: Ebene. First Column: Layer.
 
 <style type="text/css">
 	table.tableizer-table {
