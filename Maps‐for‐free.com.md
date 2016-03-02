@@ -2,6 +2,8 @@ Größe auf Datenträger für Kacheln von [maps-for-free.com](http://maps-for-fr
 Erste Zeile: Zoom-Stufe. First Row: Zoom value.  
 Erste Spalte: Ebene. First Column: Layer.
 
+Alle Angaben in MB. All values in MB.
+
 <style type="text/css">
 	table.tableizer-table {
 		font-size: 12px;
