@@ -6,7 +6,7 @@ Alle Angaben in MB. All values in MB.
 
 <table class="tableizer-table">
 <thead><tr class="tableizer-firstrow"><th></th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>Summe/Sum</th></tr></thead><tbody>
- <tr><th align="left">admin</th><td align="right">0,004</td>
+ <tr><th align="left"><a href="https://github.com/DAccord/Tiles/releases/tag/MapsForFree_Admin">admin</a></th><td align="right">0,004</td>
 	 <td align="right">0,016</td><td align="right">0,060</td>
 	 <td align="right">0,180</td><td align="right">0,496</td>
 	 <td align="right">1,460</td><td align="right">4,160</td>
